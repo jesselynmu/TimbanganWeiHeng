@@ -1,0 +1,20 @@
+# Rahasia (jangan pernah masuk Git)
+.env
+.env.*
+!.env.example
+
+# Backend
+backend/target/
+*.log
+HELP.md
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Editor dan sistem
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

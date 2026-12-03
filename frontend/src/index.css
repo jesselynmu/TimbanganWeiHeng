@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/*
+ * Tema aplikasi. Warna utama "brand" diturunkan dari hijau acuan #005b24 (brand-700).
+ * Semua halaman memakai token ini (bg-brand-700, text-brand-800, dst.) sehingga warna
+ * bisa diganti dari satu tempat.
+ */
+@theme {
+  --color-brand-50: #effaf3;
+  --color-brand-100: #d6f1df;
+  --color-brand-200: #addfc0;
+  --color-brand-300: #78c79a;
+  --color-brand-400: #3fa874;
+  --color-brand-500: #1b8a4f;
+  --color-brand-600: #0a7236;
+  --color-brand-700: #005b24;
+  --color-brand-800: #00461c;
+  --color-brand-900: #003316;
+  --color-brand-950: #00200d;
+
+  --color-surface: #f2f7f3;
+  --color-ink: #0f2418;
+
+  --shadow-card: 0 1px 2px rgb(0 32 13 / 0.06), 0 10px 28px -10px rgb(0 32 13 / 0.18);
+
+  --animate-rise: rise 0.35s ease-out both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
